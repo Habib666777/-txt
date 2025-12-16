@@ -1,0 +1,15 @@
+# Сравнение строк из двух текстовых файлов
+
+# Замените 'file1.txt' и 'file2.txt' на ваши файлы
+with open('rc1.txt', 'r', encoding='utf-8') as file1:
+    lines1 = set(file1.readlines())
+
+with open('sm8.txt', 'r', encoding='utf-8') as file2:
+    lines2 = set(file2.readlines())
+
+# Находим повторяющиеся строки
+duplicates = lines1.intersection(lines2)
+
+print("Повторяющиеся строки:")
+for line in duplicates:
+    print(line.strip())
